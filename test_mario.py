@@ -28,6 +28,7 @@ CASES = [
     ("height 1 (smallest pyramid)", ["1"]),
     ("height 10 (more than 8 rows)", ["10"]),
     ("0 is rejected", ["0", "3"]),
+    ("digits mixed with other characters are rejected", ["4a", "1 2", "3"]),
     ("a word and a negative number are rejected", ["trois", "-2", "4"]),
     ("an empty answer is rejected", ["", "2"]),
     ("a decimal number is rejected", ["2.5", "3"]),
