@@ -6,7 +6,7 @@ prints and tries to explain what is wrong.
 
 Run the tests from the exercise folder with:
 
-    python test_mario.py
+    python check_mario.py
 """
 
 import os

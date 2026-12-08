@@ -48,7 +48,7 @@ Don't use `try/except` structure, it's not needed here. A `while` loop is ok.
 Test your program from the exercise folder with:
 
 ```bash
-python test_mario.py
+python check_mario.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).
